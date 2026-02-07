@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be My Valentine ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        overflow: hidden;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        max-width: 350px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+        font-size: 2.2rem;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 1.1rem;
+        margin-bottom: 25px;
+    }
+
+    button {
+        padding: 12px 25px;
+        font-size: 1rem;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        margin: 10px;
+        transition: all 0.3s ease;
+    }
+
+    .yes {
+        background: #ff4d6d;
+        color: white;
+    }
+
+    .yes:hover {
+        transform: scale(1.1);
+        background: #ff1e4d;
+    }
+
+    .no {
+        background: white;
+        color: #ff4d6d;
+        position: relative;
+    }
+
+    .no:hover {
+        position: absolute;
+        top: Math.random() * 80 + "px";
+        left: Math.random() * 80 + "px";
+    }
+
+    .hearts span {
+        position: absolute;
+        font-size: 20px;
+        animation: float 6s infinite ease-in-out;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0); opacity: 1; }
+        100% { transform: translateY(-600px); opacity: 0; }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="hearts">
+    <span style="left:10%; animation-delay:0s;">❤️</span>
+    <span style="left:30%; animation-delay:1s;">💖</span>
+    <span style="left:50%; animation-delay:2s;">💕</span>
+    <span style="left:70%; animation-delay:3s;">💘</span>
+    <span style="left:90%; animation-delay:4s;">❤️</span>
+</div>
+
+<div class="card">
+    <h1>Hey Love 💕</h1>
+    <p>
+        From the moment you came into my life,  
+        every day feels a little brighter.  
+        <br><br>
+        Will you be my Valentine? 🌹
+    </p>
+
+    <button class="yes" onclick="yesClicked()">Yes, always ❤️</button>
+    <button class="no">No 😜</button>
+</div>
+
+<script>
+function yesClicked() {
+    document.body.innerHTML = `
+        <div style="
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            justify-content:center;
+            height:100vh;
+            background:linear-gradient(135deg,#ff758c,#ff7eb3);
+            color:white;
+            text-align:center;
+            font-family:'Segoe UI',sans-serif;">
+            <h1>Yayyy!!! 🎉💖</h1>
+            <p style="font-size:1.3rem; max-width:300px;">
+                You just made me the happiest person alive.
+                I can't wait to celebrate love with you ❤️
+            </p>
+        </div>
+    `;
+}
+</script>
+
+</body>
+</html>
